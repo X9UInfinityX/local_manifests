@@ -1,8 +1,9 @@
-# X9UInfinityX Infinity-X 4.1 COS17 local manifest
+# X9UInfinityX Infinity-X 4.2 COS17 local manifest
 
-This branch contains the X9UInfinityX repositories already available for
-Infinity-X 4.1 (Android 17) with OPPO Find X9 Ultra COS17 blobs, including the lighthouse device,
-common, camera, source-kernel, and hardware-support repositories. It also
+This branch combines Infinity-X 4.2 (Android 17) userspace with the existing
+OPPO Find X9 Ultra COS17 device, common, camera, source-kernel, and hardware
+support repositories. The device-specific repositories remain on their tested
+4.1-COS17 branches; only Infinity-X projects are updated to 4.2. It also
 includes the required SM8850 thermal/USB projects and Linux 6.12 kernel build
 dependencies.
 
@@ -27,7 +28,7 @@ repo init --no-repo-verify --git-lfs \
 Clone this local manifest after `repo init` and before `repo sync`:
 
 ```bash
-git clone -b 4.1-COS17 \
+git clone -b 4.2-COS17 \
   https://github.com/X9UInfinityX/local_manifests \
   .repo/local_manifests
 ```
@@ -49,8 +50,10 @@ repo sync -c --no-clone-bundle --no-tags --optimized-fetch --prune \
 
 ## Scope
 
-`x9u-4.1.xml` includes the X9UInfinityX repositories maintained on the
-`4.1-COS17` branch. The kernel repos use the same branch name.
+`x9u-4.2.xml` selects `4.2-COS17` for the Infinity-X forks. Device, camera,
+kernel, and Qualcomm/Lineage hardware forks stay on `4.1-COS17` or their
+existing upstream branches. The AOSP/Lineage forks of build/release,
+SettingsIntelligence, Permission, and MediaProvider also stay on `4.1-COS17`.
 
 The two SM8850 compatibility projects continue to track their maintained
 `lineage-23.2` branches in OnePlus-SM8850-Development. The kernel-platform
