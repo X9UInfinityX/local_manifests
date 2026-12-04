@@ -1,9 +1,9 @@
-# X9UInfinityX Infinity-X 4.2 COS17 local manifest
+# X9UInfinityX Infinity-X 4.3 COS17 local manifest
 
-This branch combines Infinity-X 4.2 (Android 17) userspace with the existing
+This branch combines Infinity-X 4.3 (Android 17) userspace with the existing
 OPPO Find X9 Ultra COS17 device, common, camera, source-kernel, and hardware
 support repositories. The device-specific repositories remain on their tested
-4.1-COS17 branches; only Infinity-X projects are updated to 4.2. It also
+4.1-COS17 branches; only Infinity-X projects are updated to 4.3. It also
 includes the required SM8850 thermal/USB projects and Linux 6.12 kernel build
 dependencies.
 
@@ -28,7 +28,7 @@ repo init --no-repo-verify --git-lfs \
 Clone this local manifest after `repo init` and before `repo sync`:
 
 ```bash
-git clone -b 4.2-COS17 \
+git clone -b 4.3-COS17 \
   https://github.com/X9UInfinityX/local_manifests \
   .repo/local_manifests
 ```
@@ -50,7 +50,7 @@ repo sync -c --no-clone-bundle --no-tags --optimized-fetch --prune \
 
 ## Scope
 
-`x9u-4.2.xml` selects `4.2-COS17` for the Infinity-X forks. Device, camera,
+`x9u-4.3.xml` selects `4.3-COS17` for the Infinity-X forks. Device, camera,
 kernel, and Qualcomm/Lineage hardware forks stay on `4.1-COS17` or their
 existing upstream branches. The AOSP/Lineage forks of build/release,
 SettingsIntelligence, Permission, and MediaProvider also stay on `4.1-COS17`.
