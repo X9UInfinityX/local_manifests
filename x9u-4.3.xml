@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Local Infinity-X 4.3 port; fork branches are not published yet. -->
+  <!-- Infinity-X 4.3 port with X9U COS17 device support. -->
   <remove-project path="build/make" />
   <project path="build/make" name="X9UInfinityX/build" remote="github" revision="refs/heads/4.3-COS17" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
